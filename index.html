@@ -3,58 +3,702 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi Portafolio</title>
+  <title>PowerFuel - Suplementos Deportivos Premium</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <header class="header">
-    <h1>Mi Portafolio</h1>
-    <p>Desarrollador &amp; Creador Digital</p>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span>Env&iacute;o GRATIS en compras mayores a $50.000</span>
+      <div class="topbar__links">
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#">Mi Cuenta</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon">&#9889;</span>
+        <span class="logo__text">Power<span class="logo__accent">Fuel</span></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#inicio" class="nav__link active">Inicio</a>
+        <a href="#productos" class="nav__link">Productos</a>
+        <a href="#categorias" class="nav__link">Categor&iacute;as</a>
+        <a href="#beneficios" class="nav__link">Beneficios</a>
+        <a href="#testimonios" class="nav__link">Testimonios</a>
+        <a href="#contacto" class="nav__link">Contacto</a>
+      </nav>
+      <div class="header__actions">
+        <button class="btn-icon" id="searchToggle" aria-label="Buscar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="btn-icon cart-btn" id="cartToggle" aria-label="Carrito">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="hamburger" id="menuToggle" aria-label="Men&uacute;">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Search Bar -->
+    <div class="search-bar" id="searchBar">
+      <div class="container">
+        <input type="text" placeholder="Buscar suplementos, prote&iacute;nas, creatina..." class="search-input" id="searchInput">
+      </div>
+    </div>
   </header>
 
-  <main>
-    <section class="skills">
-      <h2 class="skills__title">Skills</h2>
-      <div class="skills__grid">
+  <!-- Hero Section -->
+  <section class="hero" id="inicio">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <span class="hero__badge">NUEVA COLECCI&Oacute;N 2026</span>
+      <h1 class="hero__title">Lleva tu rendimiento<br>al <span class="text-gradient">siguiente nivel</span></h1>
+      <p class="hero__subtitle">Suplementos deportivos de grado profesional para atletas que exigen lo mejor. Formulados con ingredientes cl&iacute;nicamente probados.</p>
+      <div class="hero__buttons">
+        <a href="#productos" class="btn btn--primary btn--lg">Ver Productos</a>
+        <a href="#beneficios" class="btn btn--outline btn--lg">Conocer M&aacute;s</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <strong>50K+</strong>
+          <span>Clientes Satisfechos</span>
+        </div>
+        <div class="hero__stat">
+          <strong>200+</strong>
+          <span>Productos</span>
+        </div>
+        <div class="hero__stat">
+          <strong>99%</strong>
+          <span>Pureza Garantizada</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="card">
-          <div class="card__icon">&#9889;</div>
-          <h3 class="card__title">Superpowers</h3>
-          <p class="card__desc">Capacidad para resolver problemas complejos con soluciones creativas y eficientes.</p>
+  <!-- Brands / Trust Bar -->
+  <section class="trust-bar">
+    <div class="container">
+      <div class="trust-bar__items">
+        <div class="trust-item">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>Calidad Certificada</span>
+        </div>
+        <div class="trust-item">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          <span>Env&iacute;o Express 24h</span>
+        </div>
+        <div class="trust-item">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span>Soporte 24/7</span>
+        </div>
+        <div class="trust-item">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          <span>Resultados Comprobados</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories" id="categorias">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CATEGOR&Iacute;AS</span>
+        <h2 class="section-title">Explora Nuestras L&iacute;neas</h2>
+        <p class="section-desc">Encuentra el suplemento perfecto para tu objetivo de entrenamiento</p>
+      </div>
+      <div class="categories__grid">
+        <a href="#productos" class="category-card category-card--large">
+          <img src="https://images.unsplash.com/photo-1593095948071-474c5cc2c5a6?w=600&h=400&fit=crop" alt="Prote&iacute;nas" loading="lazy">
+          <div class="category-card__overlay">
+            <h3>Prote&iacute;nas</h3>
+            <span>32 productos</span>
+          </div>
+        </a>
+        <a href="#productos" class="category-card">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=300&fit=crop" alt="Pre-Entreno" loading="lazy">
+          <div class="category-card__overlay">
+            <h3>Pre-Entreno</h3>
+            <span>18 productos</span>
+          </div>
+        </a>
+        <a href="#productos" class="category-card">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop" alt="Creatina" loading="lazy">
+          <div class="category-card__overlay">
+            <h3>Creatina</h3>
+            <span>12 productos</span>
+          </div>
+        </a>
+        <a href="#productos" class="category-card">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=300&fit=crop" alt="Vitaminas" loading="lazy">
+          <div class="category-card__overlay">
+            <h3>Vitaminas</h3>
+            <span>24 productos</span>
+          </div>
+        </a>
+        <a href="#productos" class="category-card">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400&h=300&fit=crop" alt="Quemadores" loading="lazy">
+          <div class="category-card__overlay">
+            <h3>Quemadores</h3>
+            <span>15 productos</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products" id="productos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">PRODUCTOS DESTACADOS</span>
+        <h2 class="section-title">Los M&aacute;s Vendidos</h2>
+        <p class="section-desc">Descubre los favoritos de nuestros atletas</p>
+      </div>
+      <div class="products__filters">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="proteinas">Prote&iacute;nas</button>
+        <button class="filter-btn" data-filter="creatina">Creatina</button>
+        <button class="filter-btn" data-filter="preentreno">Pre-Entreno</button>
+        <button class="filter-btn" data-filter="vitaminas">Vitaminas</button>
+      </div>
+      <div class="products__grid">
+
+        <!-- Product 1 -->
+        <div class="product-card" data-category="proteinas">
+          <div class="product-card__badge">BESTSELLER</div>
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1593095948071-474c5cc2c5a6?w=400&h=400&fit=crop" alt="Whey Protein Gold" loading="lazy">
+            <div class="product-card__actions">
+              <button class="btn-icon-sm" aria-label="Favorito">&#9825;</button>
+              <button class="btn btn--primary btn--sm add-to-cart" data-name="Whey Protein Gold" data-price="45990">Agregar al Carrito</button>
+              <button class="btn-icon-sm" aria-label="Vista r&aacute;pida">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Prote&iacute;nas</span>
+            <h3 class="product-card__name">Whey Protein Gold Standard</h3>
+            <div class="product-card__rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-count">(2,847)</span>
+            </div>
+            <div class="product-card__price">
+              <span class="price-current">$45.990</span>
+              <span class="price-old">$59.990</span>
+              <span class="price-discount">-23%</span>
+            </div>
+          </div>
         </div>
 
-        <div class="card">
-          <div class="card__icon">&#127912;</div>
-          <h3 class="card__title">Frontend Design</h3>
-          <p class="card__desc">Creación de interfaces modernas, atractivas y responsivas con HTML y CSS.</p>
+        <!-- Product 2 -->
+        <div class="product-card" data-category="creatina">
+          <div class="product-card__badge product-card__badge--new">NUEVO</div>
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?w=400&h=400&fit=crop" alt="Creatina Monohidrato" loading="lazy">
+            <div class="product-card__actions">
+              <button class="btn-icon-sm" aria-label="Favorito">&#9825;</button>
+              <button class="btn btn--primary btn--sm add-to-cart" data-name="Creatina Monohidrato" data-price="29990">Agregar al Carrito</button>
+              <button class="btn-icon-sm" aria-label="Vista r&aacute;pida">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Creatina</span>
+            <h3 class="product-card__name">Creatina Monohidrato 500g</h3>
+            <div class="product-card__rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-count">(1,923)</span>
+            </div>
+            <div class="product-card__price">
+              <span class="price-current">$29.990</span>
+              <span class="price-old">$39.990</span>
+              <span class="price-discount">-25%</span>
+            </div>
+          </div>
         </div>
 
-        <div class="card">
-          <div class="card__icon">&#128295;</div>
-          <h3 class="card__title">MCP Builder</h3>
-          <p class="card__desc">Construcción de servidores y herramientas MCP para potenciar flujos de trabajo con IA.</p>
+        <!-- Product 3 -->
+        <div class="product-card" data-category="preentreno">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?w=400&h=400&fit=crop" alt="Pre-Workout Extreme" loading="lazy">
+            <div class="product-card__actions">
+              <button class="btn-icon-sm" aria-label="Favorito">&#9825;</button>
+              <button class="btn btn--primary btn--sm add-to-cart" data-name="Pre-Workout Extreme" data-price="38990">Agregar al Carrito</button>
+              <button class="btn-icon-sm" aria-label="Vista r&aacute;pida">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Pre-Entreno</span>
+            <h3 class="product-card__name">Pre-Workout Extreme Energy</h3>
+            <div class="product-card__rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="rating-count">(1,205)</span>
+            </div>
+            <div class="product-card__price">
+              <span class="price-current">$38.990</span>
+              <span class="price-old">$48.990</span>
+              <span class="price-discount">-20%</span>
+            </div>
+          </div>
         </div>
 
-        <div class="card">
-          <div class="card__icon">&#128269;</div>
-          <h3 class="card__title">Web App Testing</h3>
-          <p class="card__desc">Pruebas exhaustivas de aplicaciones web para garantizar calidad y rendimiento.</p>
+        <!-- Product 4 -->
+        <div class="product-card" data-category="proteinas">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1532384748853-8f54a8f476e2?w=400&h=400&fit=crop" alt="Isolate Premium" loading="lazy">
+            <div class="product-card__actions">
+              <button class="btn-icon-sm" aria-label="Favorito">&#9825;</button>
+              <button class="btn btn--primary btn--sm add-to-cart" data-name="Isolate Premium" data-price="54990">Agregar al Carrito</button>
+              <button class="btn-icon-sm" aria-label="Vista r&aacute;pida">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Prote&iacute;nas</span>
+            <h3 class="product-card__name">Whey Isolate Premium 2kg</h3>
+            <div class="product-card__rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-count">(987)</span>
+            </div>
+            <div class="product-card__price">
+              <span class="price-current">$54.990</span>
+              <span class="price-old">$69.990</span>
+              <span class="price-discount">-21%</span>
+            </div>
+          </div>
         </div>
 
-        <div class="card">
-          <div class="card__icon">&#9998;</div>
-          <h3 class="card__title">UI-UX Guide</h3>
-          <p class="card__desc">Diseño centrado en el usuario con principios de usabilidad y experiencia óptima.</p>
+        <!-- Product 5 -->
+        <div class="product-card" data-category="vitaminas">
+          <div class="product-card__badge product-card__badge--hot">HOT</div>
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&h=400&fit=crop" alt="Multivitam&iacute;nico Sport" loading="lazy">
+            <div class="product-card__actions">
+              <button class="btn-icon-sm" aria-label="Favorito">&#9825;</button>
+              <button class="btn btn--primary btn--sm add-to-cart" data-name="Multivitam&iacute;nico Sport" data-price="24990">Agregar al Carrito</button>
+              <button class="btn-icon-sm" aria-label="Vista r&aacute;pida">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Vitaminas</span>
+            <h3 class="product-card__name">Multivitam&iacute;nico Sport Pro</h3>
+            <div class="product-card__rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="rating-count">(756)</span>
+            </div>
+            <div class="product-card__price">
+              <span class="price-current">$24.990</span>
+              <span class="price-old">$32.990</span>
+              <span class="price-discount">-24%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card" data-category="preentreno">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=400&fit=crop" alt="BCAA Recovery" loading="lazy">
+            <div class="product-card__actions">
+              <button class="btn-icon-sm" aria-label="Favorito">&#9825;</button>
+              <button class="btn btn--primary btn--sm add-to-cart" data-name="BCAA Recovery" data-price="27990">Agregar al Carrito</button>
+              <button class="btn-icon-sm" aria-label="Vista r&aacute;pida">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Pre-Entreno</span>
+            <h3 class="product-card__name">BCAA Recovery Amino 400g</h3>
+            <div class="product-card__rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-count">(632)</span>
+            </div>
+            <div class="product-card__price">
+              <span class="price-current">$27.990</span>
+              <span class="price-old">$34.990</span>
+              <span class="price-discount">-20%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card" data-category="proteinas">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&h=400&fit=crop" alt="Case&iacute;na Nocturna" loading="lazy">
+            <div class="product-card__actions">
+              <button class="btn-icon-sm" aria-label="Favorito">&#9825;</button>
+              <button class="btn btn--primary btn--sm add-to-cart" data-name="Case&iacute;na Nocturna" data-price="42990">Agregar al Carrito</button>
+              <button class="btn-icon-sm" aria-label="Vista r&aacute;pida">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Prote&iacute;nas</span>
+            <h3 class="product-card__name">Case&iacute;na Nocturna Slow Release</h3>
+            <div class="product-card__rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="rating-count">(445)</span>
+            </div>
+            <div class="product-card__price">
+              <span class="price-current">$42.990</span>
+              <span class="price-old">$52.990</span>
+              <span class="price-discount">-19%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card" data-category="creatina">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=400&h=400&fit=crop" alt="Creatina HCL" loading="lazy">
+            <div class="product-card__actions">
+              <button class="btn-icon-sm" aria-label="Favorito">&#9825;</button>
+              <button class="btn btn--primary btn--sm add-to-cart" data-name="Creatina HCL" data-price="34990">Agregar al Carrito</button>
+              <button class="btn-icon-sm" aria-label="Vista r&aacute;pida">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Creatina</span>
+            <h3 class="product-card__name">Creatina HCL Advanced 300g</h3>
+            <div class="product-card__rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-count">(891)</span>
+            </div>
+            <div class="product-card__price">
+              <span class="price-current">$34.990</span>
+              <span class="price-old">$44.990</span>
+              <span class="price-discount">-22%</span>
+            </div>
+          </div>
         </div>
 
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
+  <!-- Banner Promo -->
+  <section class="promo-banner">
+    <div class="container promo-banner__inner">
+      <div class="promo-banner__content">
+        <span class="promo-banner__tag">OFERTA LIMITADA</span>
+        <h2>Combo Poder Total</h2>
+        <p>Prote&iacute;na + Creatina + Pre-Entreno con <strong>40% de descuento</strong>. Solo por esta semana.</p>
+        <div class="promo-banner__timer" id="promoTimer">
+          <div class="timer-block"><span id="days">03</span><small>D&iacute;as</small></div>
+          <div class="timer-block"><span id="hours">12</span><small>Horas</small></div>
+          <div class="timer-block"><span id="minutes">45</span><small>Min</small></div>
+          <div class="timer-block"><span id="seconds">30</span><small>Seg</small></div>
+        </div>
+        <a href="#productos" class="btn btn--primary btn--lg">Comprar Ahora</a>
+      </div>
+      <div class="promo-banner__image">
+        <img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=500&h=500&fit=crop" alt="Combo Poder Total" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="benefits" id="beneficios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">POR QU&Eacute; ELEGIRNOS</span>
+        <h2 class="section-title">La Diferencia PowerFuel</h2>
+        <p class="section-desc">Nos dedicamos a ofrecerte lo mejor para tu rendimiento</p>
+      </div>
+      <div class="benefits__grid">
+        <div class="benefit-card">
+          <div class="benefit-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </div>
+          <h3>Pureza Certificada</h3>
+          <p>Todos nuestros productos pasan por rigurosos controles de calidad y est&aacute;n certificados por laboratorios independientes.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Resultados R&aacute;pidos</h3>
+          <p>F&oacute;rmulas avanzadas con ingredientes cl&iacute;nicamente probados para resultados visibles desde la primera semana.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>Sabores Incre&iacute;bles</h3>
+          <p>M&aacute;s de 20 sabores deliciosos. Nuestras prote&iacute;nas no solo funcionan, sino que las vas a disfrutar cada d&iacute;a.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Comunidad Activa</h3>
+          <p>&Uacute;nete a m&aacute;s de 50,000 atletas que ya confian en PowerFuel para alcanzar sus metas fitness.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">TESTIMONIOS</span>
+        <h2 class="section-title">Lo que Dicen Nuestros Atletas</h2>
+        <p class="section-desc">Historias reales de personas reales</p>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">"Llevo 6 meses usando la Whey Protein Gold y los resultados son impresionantes. La mejor prote&iacute;na que he probado en sabor y resultados."</p>
+          <div class="testimonial-card__author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="Carlos M." loading="lazy">
+            <div>
+              <strong>Carlos Mart&iacute;nez</strong>
+              <span>Atleta Crossfit</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">"El pre-entreno me da una energ&iacute;a incre&iacute;ble sin el crash posterior. Lo recomiendo a todos mis alumnos del gimnasio."</p>
+          <div class="testimonial-card__author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face" alt="Laura G." loading="lazy">
+            <div>
+              <strong>Laura G&oacute;mez</strong>
+              <span>Entrenadora Personal</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">"La creatina monohidrato de PowerFuel es pura, sin rellenos. Not&eacute; mejora en fuerza y volumen en solo 3 semanas. Precio excelente."</p>
+          <div class="testimonial-card__author">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face" alt="Diego R." loading="lazy">
+            <div>
+              <strong>Diego Ram&iacute;rez</strong>
+              <span>Powerlifter</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter">
+    <div class="container newsletter__inner">
+      <div class="newsletter__content">
+        <h2>Obt&eacute;n un 15% en tu primera compra</h2>
+        <p>Suscr&iacute;bete a nuestro newsletter y recibe ofertas exclusivas, tips de entrenamiento y novedades.</p>
+      </div>
+      <form class="newsletter__form" id="newsletterForm">
+        <input type="email" placeholder="Tu correo electr&oacute;nico" required class="newsletter__input">
+        <button type="submit" class="btn btn--primary">Suscribirme</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-title">Preguntas Frecuentes</h2>
+      </div>
+      <div class="faq__list">
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>&iquest;Cu&aacute;nto tarda el env&iacute;o?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>Realizamos env&iacute;os en 24-48 horas h&aacute;biles a todo el pa&iacute;s. Para compras mayores a $50.000, el env&iacute;o es completamente gratuito.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>&iquest;Los productos tienen certificaci&oacute;n de calidad?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>S&iacute;, todos nuestros productos est&aacute;n certificados por laboratorios independientes y cumplen con las normativas internacionales de calidad y seguridad alimentaria.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>&iquest;Puedo devolver un producto?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>Tienes 30 d&iacute;as para devolver cualquier producto sin abrir. Para productos abiertos, ofrecemos garant&iacute;a de satisfacci&oacute;n si no cumple tus expectativas.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>&iquest;Cu&aacute;l es la mejor prote&iacute;na para principiantes?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>Recomendamos la Whey Protein Gold Standard. Es f&aacute;cil de digerir, tiene excelente sabor y aporta 24g de prote&iacute;na por porci&oacute;n. Ideal para empezar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CONTACTO</span>
+        <h2 class="section-title">Habla con Nosotros</h2>
+        <p class="section-desc">&iquest;Tienes dudas? Estamos aqu&iacute; para ayudarte</p>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info">
+          <div class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <strong>Direcci&oacute;n</strong>
+              <p>Av. Fitness 1234, Santiago, Chile</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <div>
+              <strong>Tel&eacute;fono</strong>
+              <p>+56 9 1234 5678</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <div>
+              <strong>Email</strong>
+              <p>contacto@powerfuel.com</p>
+            </div>
+          </div>
+          <div class="contact__social">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="TikTok">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.71a8.21 8.21 0 0 0 4.76 1.52V6.77a4.83 4.83 0 0 1-1-.08z"/></svg>
+            </a>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <div class="form-group">
+            <input type="text" placeholder="Nombre completo" required>
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Correo electr&oacute;nico" required>
+          </div>
+          <div class="form-group">
+            <select required>
+              <option value="" disabled selected>Selecciona un tema</option>
+              <option>Informaci&oacute;n de productos</option>
+              <option>Estado de pedido</option>
+              <option>Devoluciones</option>
+              <option>Asesor&iacute;a nutricional</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Tu mensaje" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar Mensaje</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
   <footer class="footer">
-    <p>&copy; 2026 Mi Portafolio. Todos los derechos reservados.</p>
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="logo">
+            <span class="logo__icon">&#9889;</span>
+            <span class="logo__text">Power<span class="logo__accent">Fuel</span></span>
+          </a>
+          <p>Suplementos deportivos premium para atletas que exigen lo mejor. Calidad, pureza y resultados garantizados.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Productos</h4>
+          <a href="#">Prote&iacute;nas</a>
+          <a href="#">Creatina</a>
+          <a href="#">Pre-Entreno</a>
+          <a href="#">Vitaminas</a>
+          <a href="#">Quemadores</a>
+        </div>
+        <div class="footer__links">
+          <h4>Empresa</h4>
+          <a href="#">Sobre Nosotros</a>
+          <a href="#">Blog</a>
+          <a href="#">Trabaja con Nosotros</a>
+          <a href="#">Programa de Afiliados</a>
+        </div>
+        <div class="footer__links">
+          <h4>Soporte</h4>
+          <a href="#">Centro de Ayuda</a>
+          <a href="#">Env&iacute;os y Entregas</a>
+          <a href="#">Pol&iacute;tica de Devoluciones</a>
+          <a href="#">T&eacute;rminos y Condiciones</a>
+          <a href="#">Privacidad</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 PowerFuel. Todos los derechos reservados.</p>
+        <div class="footer__payments">
+          <span class="payment-icon">VISA</span>
+          <span class="payment-icon">MC</span>
+          <span class="payment-icon">AMEX</span>
+          <span class="payment-icon">PayPal</span>
+        </div>
+      </div>
+    </div>
   </footer>
 
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-sidebar__header">
+      <h3>Tu Carrito</h3>
+      <button class="btn-icon" id="cartClose" aria-label="Cerrar">&times;</button>
+    </div>
+    <div class="cart-sidebar__items" id="cartItems">
+      <div class="cart-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <p>Tu carrito est&aacute; vac&iacute;o</p>
+      </div>
+    </div>
+    <div class="cart-sidebar__footer" id="cartFooter" style="display:none;">
+      <div class="cart-total">
+        <span>Total:</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+      <button class="btn btn--primary btn--full">Ir a Pagar</button>
+      <button class="btn btn--outline btn--full" id="clearCart">Vaciar Carrito</button>
+    </div>
+  </aside>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
 </body>
 </html>
